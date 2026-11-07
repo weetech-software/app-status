@@ -86,6 +86,12 @@ export default function Dashboard() {
       "-"
     )}`;
 
+    return server.board ? (
+       <Link to={link}>{server.name} board</Link>
+    ) : (
+       <>{server.name} status</>
+    );
+
   };
 
 
