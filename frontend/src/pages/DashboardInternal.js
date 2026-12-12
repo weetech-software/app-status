@@ -98,7 +98,7 @@ export default function Dashboard() {
      <div className="App">
         <Container sx={{ marginY: 5 }}>
           {loadingServerList ? (
-
+             <CircularProgress />
           ) : (
 
           )}
