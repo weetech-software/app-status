@@ -101,6 +101,7 @@ export default function Dashboard() {
              <CircularProgress />
           ) : (
              <div>
+                <Breadcrumb path={location.pathname} />
 
              </div>
           )}
