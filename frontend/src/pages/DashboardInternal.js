@@ -102,7 +102,9 @@ export default function Dashboard() {
           ) : (
              <div>
                 <Breadcrumb path={location.pathname} />
+                {servers.map((server, idx) => (
 
+                ))}
              </div>
           )}
         </Container>
